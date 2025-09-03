@@ -1,0 +1,23 @@
+# ninja log v5
+36	6349	7753343786120427	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	b9317cad720ce0a9
+207	1448	7753343737191535	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	18147d7e355328ff
+1450	1956	7753343742197888	C:/Dev/Unity/Draw to Love/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/x6u5e3k4/obj/arm64-v8a/libswappywrapper.so	e9c40bb13d8be413
+142	6036	7753343782958874	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	72bd44020b4a71c8
+161	5107	7753343773720490	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	68dd0d87eba09ec3
+95	5124	7753343773849532	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	b1179dfec45efaab
+77	5197	7753343774640324	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	b8291ef74112ebca
+116	5999	7753343782499760	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	faa69978b020c4a5
+56	5437	7753343776985262	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	58becf8e747b0312
+181	5209	7753343774761472	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	c1a2ceb9cd7b00d2
+6350	6701	7753343789677462	C:/Dev/Unity/Draw to Love/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/x6u5e3k4/obj/arm64-v8a/libgame.so	2b5f437e457d8c42
+199	1173	7753364461706483	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	18147d7e355328ff
+1174	1542	7753364465391648	C:/Dev/Unity/Draw to Love/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/x6u5e3k4/obj/arm64-v8a/libswappywrapper.so	e9c40bb13d8be413
+178	4571	7753364495368872	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	68dd0d87eba09ec3
+108	4634	7753364495741656	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	b1179dfec45efaab
+63	4809	7753364496713827	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	b8291ef74112ebca
+162	4815	7753364497055854	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	c1a2ceb9cd7b00d2
+84	4877	7753364498671613	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	58becf8e747b0312
+143	5169	7753364501113410	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	faa69978b020c4a5
+124	5538	7753364505380724	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	72bd44020b4a71c8
+23	5884	7753364508781339	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	b9317cad720ce0a9
+5885	6158	7753364511548124	C:/Dev/Unity/Draw to Love/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/x6u5e3k4/obj/arm64-v8a/libgame.so	2b5f437e457d8c42
